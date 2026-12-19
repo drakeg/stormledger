@@ -1,0 +1,31 @@
+{
+  "name": "stormledger",
+  "version": "0.1.0",
+  "description": "StormLedger validation landing page",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drakeg/stormledger.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/drakeg/stormledger/issues"
+  },
+  "homepage": "https://github.com/drakeg/stormledger#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.3"
+  },
+  "private": true
+}
